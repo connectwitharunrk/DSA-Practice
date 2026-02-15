@@ -24,4 +24,16 @@ class Solution1832 {
 
         return result
     }
+
+    fun checkIfPangram1(sentence: String): Boolean {
+        if (sentence.length < 26) return false
+
+        val set = HashSet<Char>()
+
+        for (ch in sentence) {
+            set.add(ch)
+        }
+
+        return set.size == 26
+    }
 }
